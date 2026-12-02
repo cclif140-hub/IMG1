@@ -71,6 +71,7 @@ The named entity columns identify the software, systems, and technical terms ass
     └── SIGKILL/SIGCHLD/  
         ├── Freezing 
 
+**Tab 3: Relationships Between Named Entities and Shared Problem States**
 
 ## Section 2: AppImage discussions most often concern launching software or managing installations and updates.
 
