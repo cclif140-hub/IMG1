@@ -71,7 +71,7 @@ The named entity columns identify the software, systems, and technical terms ass
     └── SIGKILL/SIGCHLD/  
         ├── Freezing 
 
-**Tab 3: Relationships Between Named Entities and Shared Problem States**
+**Tab 2: Relationships Between Named Entities and Shared Problem States**
 
 ## Section 2: AppImage discussions most often concern launching software or managing installations and updates.
 
@@ -99,7 +99,7 @@ The entity table organizes 13 sampled forum topics tagged with AppImage. Each ro
 | 16 | VSCodium AppImage won't launch; symbol lookup error; libgio | 1 | 2614 | qt; appimage | VSCodium | Appimage | Loading / startup |
 | 21 | UnityHub can't install a unity version | 1 | 2727 | xfce; appimage; unity | UnityHub |  | Installation / updating / removal |
 
-**Tab 1: Thirteen sampled Third-Party Software forum topics tagged with AppImage, ranked by reply count and classified by named entities and problem states identified from subject lines.**
+**Tab 3: Thirteen sampled Third-Party Software forum topics tagged with AppImage, ranked by reply count and classified by named entities and problem states identified from subject lines.**
 
 ## Section 3: AppImage has the widest range of reported problems, while DeLinuxCo/Cinnamon ISO, LibreOffice, and Unity Hub share installation, updating, and removal issues. 
 
@@ -143,6 +143,6 @@ The logic tree organizes the sampled Manjaro forum discussions by software appli
     ├── Installation   
     ├── Updating  
     └── Removal   
-**Tab 3: Relationships Between Named Entities and Problem States**
+**Tab 4: Relationships Between Named Entities and Problem States**
 
 
