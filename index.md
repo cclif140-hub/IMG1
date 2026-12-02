@@ -11,6 +11,7 @@ Section 1 highlights recurring installation, updating, and removal issues across
 Section 2 identifies loading and startup as the most frequent problem classification in the AppImage-tagged discussions.
 
 Section 3 compares software entities and their reported problem states, revealing shared conditions and AppImage's wider range of problems. 
+> *This white paper is based on a limited sample of Manjaro forum discussions. The findings reflect the selected discussions and are not intended to represent all software-related problems within the Manjaro community.*
 
 ## 
 
